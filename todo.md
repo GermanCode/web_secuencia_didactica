@@ -5,18 +5,18 @@
 
 ### Fase 2: Configuración de GitHub y repositorio
 - [x] Inicializar un repositorio Git local.
-- [ ] Crear un repositorio remoto en GitHub.
-- [ ] Configurar las credenciales de GitHub.
+- [x] Crear un repositorio remoto en GitHub.
+- [x] Configurar las credenciales de GitHub.
 
 ### Fase 3: Diseño y desarrollo de la página web
-- [ ] Crear la estructura básica de la página web (HTML, CSS, JS).
-- [ ] Integrar el contenido de la secuencia didáctica en la página.
-- [ ] Diseñar una interfaz visualmente atractiva.
+- [x] Crear la estructura básica de la página web (HTML, CSS, JS).
+- [x] Integrar el contenido de la secuencia didáctica en la página.
+- [x] Diseñar una interfaz visualmente atractiva.
 
 ### Fase 4: Implementación interactiva y optimización visual
-- [ ] Añadir interactividad a las actividades (botones, enlaces, etc.).
-- [ ] Optimizar el diseño para diferentes dispositivos (responsive design).
-- [ ] Mejorar la estética general con animaciones o transiciones.
+- [x] Añadir interactividad a las actividades (botones, enlaces, etc.).
+- [x] Optimizar el diseño para diferentes dispositivos (responsive design).
+- [x] Mejorar la estética general con animaciones o transiciones.
 
 ### Fase 5: Despliegue en GitHub Pages
 - [ ] Subir los archivos al repositorio de GitHub.
